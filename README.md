@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**NixNux123/NixNux123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm NixNux123 🏳️‍🌈, a student, developer and system administrator from Germany. I'm currently studying at a technical gymnasium. In my spare time, I enjoy tinkering with code, servers and IT infrastructure.
 
-Here are some ideas to get you started:
+## Technical Skills and Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Virtualization:** Proxmox
+- **Containerization:** Docker
+- **Firewall:** iptables/nftables, OPNSense
+- **Mail:** mailcow
+- **VPN/Zero-Trust:** Wireguard, Netbird
+- **IAM:** Zitadel
+- **Office:** Nextcloud
+- **DNS:** Technitium
+- **Web:** Nginx, Apache2
+- **Database:** SQL (MariaDB, Postgres, Sqlite), NoSQL (Redis/Valkey)
+- **Git:** Gitea, Forgejo, Github
+- **Chat:** Matrix
+- **Development:**
+	* Python
+	* Java 
+	* C++ (Microcontroller, PlatfromIO)
+	* Go (Learning)
+	* Rust (Learning)
+	
+- *Other open source software I use/host myself*
+
+## Projects
+
+- [FynnCraft.de](https://www.fynncraft.de): Infrastructure and Administration
+- Minekube.net: Technical Moderation
+    * [Connect](https://connect.minekube.com)
+    * [Gate](https://gate.minekube.com)
+
+
+## Connect with me
+- Discord: `nixnux123`
+- Email: [nixnux123@fynncloud.net](mailto:nixnux123@fynncloud.net)
