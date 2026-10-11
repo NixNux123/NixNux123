@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm NixNux123 🏳️‍🌈, a student, developer and system administrator from Germany. I'm currently studying at a technical gymnasium. In my spare time, I enjoy tinkering with code, servers and IT infrastructure.
+I'm NixNux123, a student, developer and system administrator from Germany. I'm currently studying at a technical gymnasium. In my spare time, I enjoy tinkering with code, servers and IT infrastructure.
 
 ## Technical Skills and Experience
 
@@ -10,24 +10,25 @@ I'm NixNux123 🏳️‍🌈, a student, developer and system administrator from
 - **Mail:** mailcow
 - **VPN/Zero-Trust:** Wireguard, Netbird
 - **IAM:** Zitadel
-- **Office:** Nextcloud
+- **Groupware:** Nextcloud
 - **DNS:** Technitium
 - **Web:** Nginx, Apache2
-- **Database:** SQL (MariaDB, Postgres, Sqlite), NoSQL (Redis/Valkey)
-- **Git:** Gitea, Forgejo, Github
+- **Database:** SQL (MariaDB, Postgres), NoSQL (Redis/Valkey)
+- **Git:** Forgejo, Github
 - **Chat:** Matrix
+- **Minecraft**: Paper, Velocity, Gate, Bungeecord, CloudNet
 - **Development:**
 	* Python
 	* Java 
-	* C++ (Microcontroller, PlatfromIO)
-	* Go (Learning)
-	* Rust (Learning)
+	* C++ (Microcontroller)
+	* Go (Still learning the basics)
+	* Rust (Still learning the basics)
 	
 - *Other open source software I use/host myself*
 
 ## Projects
 
-- [FynnCraft.de](https://www.fynncraft.de): Infrastructure and Administration
+- [FynnCraft.de](https://www.fynncraft.de) Minecraft Network: Infrastructure and Administration
 - Minekube.net: Technical Moderation
     * [Connect](https://connect.minekube.com)
     * [Gate](https://gate.minekube.com)
@@ -35,4 +36,5 @@ I'm NixNux123 🏳️‍🌈, a student, developer and system administrator from
 
 ## Connect with me
 - Discord: `nixnux123`
+- Fluxer: `NixNux123#1246`
 - Email: [nixnux123@fynncloud.net](mailto:nixnux123@fynncloud.net)
